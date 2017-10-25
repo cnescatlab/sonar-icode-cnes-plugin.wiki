@@ -1,5 +1,4 @@
 Welcome to the sonar-icode-cnes-plugin wiki!
-
 [![Travis](https://travis-ci.org/CfrancCyrille/sonar-icode-cnes-plugin.svg?branch=master)](https://travis-ci.org/CfrancCyrille/sonar-icode-cnes-plugin)
 [![SonarQube](https://sonarcloud.io/api/badges/gate?key=fr.cnes.sonarqube.plugins%3Asonar-icode-cnes-plugin)](https://sonarcloud.io/dashboard?id=fr.cnes.sonarqube.plugins%3Asonar-icode-cnes-plugin)
 
