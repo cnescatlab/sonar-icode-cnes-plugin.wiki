@@ -4,7 +4,7 @@
 * [[Install|Home#install]]
 * [[Configure|Home#configure]]
 * [[Run|Home#run]]
-* [[Frama-c plugin rules definition|Home#frama-c-plugin-rules-definition]]
+* [[i-Code CNES plugin rules definition|Home#i-code-cnes-plugin-rules-definition]]
 * [[Contribute|Home#contribute]]
 * [[Support|Home#support]]
 * [[Licensing|Home#licensing]]
