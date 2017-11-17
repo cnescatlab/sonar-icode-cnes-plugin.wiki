@@ -2,7 +2,7 @@
 
 ##Configure Travis badge
 
-Travis badge: [![Build Status](https://travis-ci.org/CfrancCyrille/sonar-icode-cnes-plugin.svg?branch=master)](https://travis-ci.org/CfrancCyrille/sonar-icode-cnes-plugin)
+Travis badge: [![Build Status](https://travis-ci.org/lequal/sonar-icode-cnes-plugin.svg?branch=master)](https://travis-ci.org/lequal/sonar-icode-cnes-plugin)
 
 Travis allow you to add a Travis build badge easily:
  1. Select your plugin into Travis

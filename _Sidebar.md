@@ -1,13 +1,16 @@
 **[[Home]]**
-
-**[[Get started]]**
-* [[Install|Get-started#Install]]
-* [[Prepare project|Get-started#prepare-project]]
+* [[About|Home#about]]
+* [[Build|Home#build]]
+* [[Install|Home#install]]
+* [[Configure|Home#configure]]
+* [[Run|Home#run]]
+* [[Frama-c plugin rules definition|Home#frama-c-plugin-rules-definition]]
+* [[Contribute|Home#contribute]]
+* [[Support|Home#support]]
+* [[Licensing|Home#licensing]]
 
 **[[Documentation]]**
 
 **[[Architecture]]**
-
-**[[Contribute]]**
 
 **[[Continuous Integration]]**
