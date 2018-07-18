@@ -34,7 +34,19 @@ Required : git, Java 8 and maven 3.5.0 (or latest)
 
 # Configure
   * Open SonarQube web interfaces `http://<SonarQube_installation_host_ip>:9000` or `http://localhost:9000` if your are on the host machine.
-  * Select "Icode Quality Profile" and add selected i-Code CNES rules to the Profile.
+  * Select "Sonar way" profile and add wanted i-Code CNES rules to it.
+  * There are three built-in quality profiles:
+    * Sonar way [Fortran 77]
+    * Sonar way [Fortran 90]
+    * Sonar way [Shell]
+  * There are four customizable properties:
+
+| Key | Description | Default value |
+| :------------ | :------------- | -------------: |
+| sonar.icode.reports.path | Path to the i-Code reports. Multiple paths can be provided. | _result.res_ |
+| sonar.icode.f77.file.suffixes | List of suffixes for Fortran 77 files to analyze. Use a coma-separated list of extension. | _.f,.f77,.for,.fpp,.ftn,.F,.F77,.FOR,.FPP,.FTN_ |
+| sonar.icode.f90.file.suffixes | List of suffixes for Fortran 90 files to analyze. Use a coma-separated list of extension. | _.f90,.F90_ |
+| sonar.icode.shell.file.suffixes | List of suffixes for Shell files to analyze. Use a coma-separated list of extension. | _.sh,.ksh,.bash_ |
 
 # Run
 ## Prepare i-Code CNES project
@@ -42,7 +54,7 @@ For all project source files, run:
 `icode  <source_file> > <result_file>`
 
 Where:
- - The source file `<source_file>` shall have for extension ***.f***, ***.f77***, ***.f90*** or ***.sh***.
+ - The source file `<source_file>` shall have for extension what is defined in plugin's properties.
  - The i-Code CNES standard output stream shall be stored into a report file whose name is given in SonarQube property `sonar.icode.reports.path`.
 
 ## Configure sonar-scanner
