@@ -1,8 +1,8 @@
 [![Build Status](https://travis-ci.org/lequal/sonar-icode-cnes-plugin.svg?branch=master)](https://travis-ci.org/lequal/sonar-icode-cnes-plugin)
-![SonarQube Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=fr.cnes.sonarqube.plugins%3Asonar-icode-plugin&metric=alert_status)
-![SonarQube Bugs](https://sonarcloud.io/api/project_badges/measure?project=fr.cnes.sonarqube.plugins%3Asonar-icode-plugin&metric=bugs)
-![SonarQube Coverage](https://sonarcloud.io/api/project_badges/measure?project=fr.cnes.sonarqube.plugins%3Asonar-icode-plugin&metric=coverage)
-![SonarQube Technical Debt](https://sonarcloud.io/api/project_badges/measure?project=fr.cnes.sonarqube.plugins%3Asonar-icode-plugin&metric=sqale_index)
+![SonarQube Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=fr.cnes.sonarqube.plugins%3Asonar-icode-cnes-plugin&metric=alert_status)
+![SonarQube Bugs](https://sonarcloud.io/api/project_badges/measure?project=fr.cnes.sonarqube.plugins%3Asonar-icode-cnes-plugin&metric=bugs)
+![SonarQube Coverage](https://sonarcloud.io/api/project_badges/measure?project=fr.cnes.sonarqube.plugins%3Asonar-icode-cnes-plugin&metric=coverage)
+![SonarQube Technical Debt](https://sonarcloud.io/api/project_badges/measure?project=fr.cnes.sonarqube.plugins%3Asonar-icode-cnes-plugin&metric=sqale_index)
 
 Welcome to the sonar-icode-cnes-plugin wiki!
 
@@ -19,7 +19,7 @@ Welcome to the sonar-icode-cnes-plugin wiki!
 
 # About
 Sonar-icode-cnes-plugin is a SonarQube plugin integrating i-Code CNES results into SonarQube dashboard.
-i-Code CNES is a free open source code checker for Fortran and Shell, available here : <https://github.com/lequal/i-CodeCNES>.
+i-Code CNES is a free open source code checker for Fortran and Shell, available here: <https://github.com/lequal/i-CodeCNES>.
 
 # Build
 Required : git, Java 8 and maven 3.5.0 (or latest)
@@ -29,8 +29,8 @@ Required : git, Java 8 and maven 3.5.0 (or latest)
 
 # Install
   * Copy the generated jar into `<SonarQube_installation_directory>/extensions/plugins`.
-  * Restart SonarQube : `sonar restart` or `service sonar restart`
-  * Check SonarQube logs : `tail -f <SonarQube_installation_directory>/logs/web.log`
+  * Restart SonarQube: `sonar restart` or `service sonar restart`
+  * Check SonarQube logs: `tail -f <SonarQube_installation_directory>/logs/web.log`
 
 # Configure
   * Open SonarQube web interfaces `http://<SonarQube_installation_host_ip>:9000` or `http://localhost:9000` if your are on the host machine.
