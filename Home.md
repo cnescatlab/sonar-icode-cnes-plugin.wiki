@@ -80,8 +80,8 @@ For more information on rules definition, please look directly on i-Code CNES gi
 # Contribute
 You can contribute to sonar-icode-cnes-plugin :
 * following the defined [CODE_OF_CONDUCT](https://github.com/lequal/sonar-icode-cnes-plugin/blob/master/CODE_OF_CONDUCT.md)
-* using the [PULL_REQUEST_TEMPLATE](https://github.com/lequal/sonar-icode-cnes-plugin/blob/master/PULL_REQUEST_TEMPLATE)
-* using the [ISSUE_TEMPLATE](https://github.com/lequal/sonar-icode-cnes-plugin/blob/master/ISSUE_TEMPLATE.md)
+* using the [PULL_REQUEST_TEMPLATE](https://github.com/lequal/sonar-icode-cnes-plugin/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
+* using the [ISSUE_TEMPLATE](https://github.com/lequal/sonar-icode-cnes-plugin/blob/master/.github/ISSUE_TEMPLATE/bug_report.md)
 
 # Support
 Contact : L-lequal@cnes.fr
